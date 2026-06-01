@@ -1,10 +1,10 @@
-# 🎬 API de Películas
+# API de Películas
 
 API REST construida con Node.js, Express, Prisma y JWT. Permite gestionar películas y reseñas con autenticación de usuarios.
 
 ---
 
-## 🚀 Tecnologías
+## Tecnologías
 
 | Tecnología | Descripción |
 |------------|-------------|
@@ -17,7 +17,7 @@ API REST construida con Node.js, Express, Prisma y JWT. Permite gestionar pelíc
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 api-peliculas/
@@ -35,7 +35,7 @@ api-peliculas/
 
 ---
 
-## ⚙️ Instalación
+## Instalación
 
 ### 1. Clona el repositorio
 
@@ -74,7 +74,7 @@ El servidor corre en `http://localhost:3000`
 
 ---
 
-## 🔐 Autenticación
+## Autenticación
 
 Los endpoints de escritura (POST, DELETE) requieren un token JWT. Para obtenerlo:
 
@@ -88,7 +88,7 @@ Authorization: Bearer tu_token_aqui
 
 ---
 
-## 📡 Endpoints
+## Endpoints
 
 ### Autenticación
 
@@ -195,7 +195,7 @@ Respuesta `200`:
 
 ---
 
-#### Crear película 🔒
+#### Crear película
 ```
 POST /peliculas
 ```
@@ -217,7 +217,7 @@ Respuesta `201`:
 
 ---
 
-#### Crear película con reseñas 🔒
+#### Crear película con reseñas
 ```
 POST /peliculas/completa
 ```
@@ -255,7 +255,7 @@ Respuesta `201`:
 
 ---
 
-#### Agregar reseña a una película 🔒
+#### Agregar reseña a una película
 ```
 POST /peliculas/:id/resenas
 ```
@@ -280,7 +280,7 @@ Respuesta `201`:
 
 ---
 
-#### Eliminar película 🔒
+#### Eliminar película
 ```
 DELETE /peliculas/:id
 ```
@@ -288,7 +288,7 @@ Respuesta `204`: Sin contenido
 
 ---
 
-## 🗄️ Modelos de base de datos
+## Modelos de base de datos
 
 ```prisma
 model Pelicula {
@@ -316,9 +316,9 @@ model Usuario {
 
 ---
 
-## 🔒 Endpoints protegidos
+## Endpoints protegidos
 
-Los endpoints marcados con 🔒 requieren token JWT. Sin token devuelven:
+Los endpoints marcados con requieren token JWT. Sin token devuelven:
 
 ```json
 {
@@ -336,7 +336,7 @@ Con token inválido devuelven:
 
 ---
 
-## 📋 Códigos de respuesta
+## Códigos de respuesta
 
 | Código | Significado |
 |--------|-------------|
