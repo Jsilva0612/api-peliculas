@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Pelicula {
+  id      Int      @id @default(autoincrement())
+  titulo  String
+  anio     Int
+  resenas Resena[]
+}
+
+model Resena {
+  id         Int      @id @default(autoincrement())
+  autor      String
+  comentario String
+  puntaje    Int
+  peliculaId Int
+  pelicula   Pelicula @relation(fields: [peliculaId], references: [id])
+}
+
+model Usuario {
+  id       Int    @id @default(autoincrement())
+  email    String @unique
+  password String
+} 
